@@ -9,7 +9,8 @@
       "type": "string",
       "default": "",
       "title": "Client ID",
-      "description": "From your app at developer.spotify.com (Dashboard → your app → Settings). The module's README shows how to make one.",
+      "description": "From your Spotify app's Settings.",
+      "help": "From your app at developer.spotify.com (Dashboard → your app → Settings). The module's README shows how to make one.",
       "group": "Spotify Login"
     },
     "auth_response": {
@@ -17,8 +18,8 @@
       "format": "password",
       "default": "",
       "title": "Login address",
-      "description": "After logging in through the address on the card, paste the address you landed on here and save.",
-      "help": "Paste the address your browser landed on (http://127.0.0.1:8888/callback?code=…).",
+      "description": "Paste the address you landed on after logging in.",
+      "help": "After logging in through the address on the card, paste the address you landed on here and save.\n\nPaste the address your browser landed on (http://127.0.0.1:8888/callback?code=…).",
       "group": "Spotify Login"
     },
     "show_title": {
@@ -62,8 +63,8 @@
       "type": "boolean",
       "default": false,
       "title": "Send a heads-up when a new track starts",
-      "description": "Also show the track and artist large in the centre of the mirror.",
-      "help": "Needs the Heads-up module installed, with mirrordash_now_playing_spotify added under its \"Modules that may send\"."
+      "description": "Also show them large in the centre of the mirror.",
+      "help": "Shows the track and artist large in the centre of the mirror.\n\nNeeds the Heads-up module installed, with mirrordash_now_playing_spotify added under its \"Modules that may send\"."
     },
     "show_progress": {
       "type": "boolean",
@@ -81,7 +82,8 @@
       "type": "boolean",
       "default": true,
       "title": "Show playlist",
-      "description": "The playlist it plays from (or Liked Songs), when it plays from one."
+      "description": "The playlist it plays from, if any.",
+      "help": "Shows the playlist it plays from (or Liked Songs), when it plays from one."
     },
     "show_device": {
       "type": "boolean",
